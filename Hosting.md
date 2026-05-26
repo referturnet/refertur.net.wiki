@@ -1,8 +1,7 @@
 # Хостинг Timeweb: Полный обзор Cloud и Виртуальных решений для refertur.net
-
 <!-- SEO Metadata
 Title: Хостинг Timeweb Cloud и VDS — Полный обзор, настройка и промокоды 2026
-Description: Профессиональная настройка Timeweb Cloud и Виртуального хостинга. Скидки до 20% по промокодам refertur. Как выбрать лучший хостинг для WordPress.
+Description: Профессиональная настройка Timeweb Cloud и Виртуального хостинга. Скидки по промокодам refertur. Как выбрать лучший хостинг для WordPress.
 Keywords: Timeweb Cloud, Timeweb Hosting, VPS, VDS, SSH настройка, промокод Timeweb, миграция сайта, SSH ключ, Ubuntu 22.04
 -->
 
@@ -25,7 +24,6 @@ Keywords: Timeweb Cloud, Timeweb Hosting, VPS, VDS, SSH настройка, пр
 ### ☁️ Timeweb Cloud (VDS/VPS)
 *Для высоконагруженных систем, Docker-контейнеров и полного root-контроля.*
 - **Скидка 10%** на первую оплату VDS: промокод **`referturcloud10`**
-- **Скидка 20%** на первую оплату VDS: промокод **`referturcloud20`**
 - **🔗 Ссылка для активации:** [Зарегистрироваться в Timeweb Cloud](https://timeweb.cloud/?i=35886)
 
 ---
@@ -39,7 +37,7 @@ Keywords: Timeweb Cloud, Timeweb Hosting, VPS, VDS, SSH настройка, пр
 | Шаг | Действие | Команда / Описание |
 | :--- | :--- | :--- |
 | **1** | Генерация ключей | `ssh-keygen -t ed25519 -C "admin@refertur.net"` |
-| **2** | Добавление на сервер | Скопируйте содержимое `.pub` в `~/.ssh/authorized_keys` |
+| **2** | Добавление на сервер | Скопируйте содержимое `.pub` in `~/.ssh/authorized_keys` |
 | **3** | Отключение паролей | `PasswordAuthentication no` в `/etc/ssh/sshd_config` |
 | **4** | Смена порта | Измените 22 на 2222 (или другой) для защиты от ботов |
 
@@ -58,6 +56,7 @@ Keywords: Timeweb Cloud, Timeweb Hosting, VPS, VDS, SSH настройка, пр
 ---
 
 ## 📈 Репутация и Мониторинг
+
 Для отслеживания качества работы и сбора отзывов мы интегрировали:
 👉 **[MyReviews.dev](https://myreviews.dev/?i=35886)** — лучший инструмент для управления репутацией и мониторинга отзывов клиентов.
 
@@ -66,7 +65,7 @@ Keywords: Timeweb Cloud, Timeweb Hosting, VPS, VDS, SSH настройка, пр
 ## ❓ Часто задаваемые вопросы (FAQ)
 
 ### Как активировать промокод в Timeweb Cloud?
-Текст: Для активации скидки 10% или 20% введите промокод `referturcloud10` или `referturcloud20` в разделе "Финансы" -> "Активация промокода" перед пополнением баланса.
+Текст: Для активации скидки 10% введите промокод `referturcloud10` в разделе "Финансы" -> "Активация промокода" перед пополнением баланса.
 
 ### Можно ли перенести сайт на Timeweb бесплатно?
 Текст: Да, специалисты Timeweb осуществляют бесплатный перенос сайтов "под ключ". Просто создайте тикет в поддержку после регистрации по нашей [ссылке](https://timeweb.com/ru/?i=35886).
@@ -79,7 +78,6 @@ Keywords: Timeweb Cloud, Timeweb Hosting, VPS, VDS, SSH настройка, пр
 ## 📖 Инструкция How-To: Быстрый старт на VPS
 
 ### Как развернуть окружение refertur.net
-
 1. **Заказ сервера:** Выберите Timeweb Cloud, ОС Ubuntu 22.04.
 2. **SSH Авторизация:** Добавьте свой публичный ключ при создании сервера.
 3. **Обновление ПО:** Выполните `sudo apt update && sudo apt upgrade -y`.
@@ -122,7 +120,7 @@ Keywords: Timeweb Cloud, Timeweb Hosting, VPS, VDS, SSH настройка, пр
       "name": "Какие промокоды актуальны для Timeweb в 2026 году?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Для хостинга: referturmonth (1 мес бесплатно). Для Cloud: referturcloud20 (скидка 20%)."
+        "text": "Для хостинга: referturmonth (1 мес бесплатно). Для Cloud: referturcloud10 (скидка 10%)."
       }
     }
   ]
@@ -130,4 +128,5 @@ Keywords: Timeweb Cloud, Timeweb Hosting, VPS, VDS, SSH настройка, пр
 ```
 
 ---
+
 > **Разделы Wiki:** [Home](/wiki/Home) | [Architecture](/wiki/Architecture) | [Roadmap](/wiki/Roadmap) | [Content Map](/wiki/Content-Map)
